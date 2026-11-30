@@ -46,11 +46,11 @@
     },
     {
       "name": "bellwether",
-      "$comment": "The ref follows main because Bellwether has no git tag yet. Pin a tag here at its next release. Until then, an install takes the head of main, and the version in its plugin.json names the last npm release, not that commit.",
+      "$comment": "The ref pins the tag of Bellwether's latest release. Each release moves the ref to that release's tag, so an install takes the released commit, and the version in its plugin.json matches the tag.",
       "source": {
         "source": "url",
         "url": "https://github.com/elecnix/bellwether.git",
-        "ref": "main"
+        "ref": "v0.1.22"
       },
       "description": "Start a child coding agent in a new herdr tab and get a new turn in the parent when it reports, goes idle, blocks, stalls or exits."
     },
