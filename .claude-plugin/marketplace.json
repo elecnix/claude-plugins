@@ -1,6 +1,6 @@
 {
   "name": "elecnix-plugins",
-  "description": "Claude Code plugins by elecnix: gh-monitor, agent-identity, skills-lock-autoinstall, your-attention, and bellwether.",
+  "description": "Claude Code plugins by elecnix: gh-monitor, agent-identity, skills-lock-autoinstall, your-attention, bellwether, and claude-load-aware.",
   "owner": {
     "name": "Nicolas Marchildon",
     "url": "https://github.com/elecnix"
@@ -53,6 +53,16 @@
         "ref": "main"
       },
       "description": "Start a child coding agent in a new herdr tab and get a new turn in the parent when it reports, goes idle, blocks, stalls or exits."
+    },
+    {
+      "name": "claude-load-aware",
+      "$comment": "The ref follows main because claude-load-aware has no git tag yet. Its plugin.json declares 0.1.0, the same version as its package.json. Pin a tag here at its next release.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/elecnix/claude-load-aware.git",
+        "ref": "main"
+      },
+      "description": "Adds machine load, memory use, swap use and disk I/O pressure to the current turn when any of them changes band."
     }
   ]
 }
