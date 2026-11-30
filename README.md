@@ -37,8 +37,9 @@ claude plugin install gh-monitor@elecnix-plugins
 | `skills-lock-autoinstall` | [elecnix/skills-lock-autoinstall](https://github.com/elecnix/skills-lock-autoinstall) | Installs agent skills from a `skills-lock.json` lock file when a session starts. |
 | `your-attention` | [elecnix/your-attention](https://github.com/elecnix/your-attention) | Gives a session an inbox where its questions arrive as cards, and sends your answers back to it. |
 | `bellwether` | [elecnix/bellwether](https://github.com/elecnix/bellwether) | Starts child coding agents in herdr tabs, and starts a new turn in the parent when a child reports, goes idle, blocks, stalls or exits. |
+| `claude-load-aware` | [elecnix/claude-load-aware](https://github.com/elecnix/claude-load-aware) | Adds machine load, memory use, swap use and disk I/O pressure to the current turn when any of them changes band. |
 
-Each entry pins a tag, so a push to a plugin's repository changes nothing until a commit here moves the pin. `bellwether` is the exception: it has no tag yet, so its entry follows `main` until its next release.
+Each entry pins a tag, so a push to a plugin's repository changes nothing until a commit here moves the pin. `bellwether` and `claude-load-aware` are the exceptions: neither has a tag yet, so their entries follow `main` until their next release.
 
 ## Install without a GitHub SSH key
 
