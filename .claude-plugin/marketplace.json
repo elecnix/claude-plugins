@@ -36,11 +36,11 @@
     },
     {
       "name": "your-attention",
-      "$comment": "Installs come from the claude-plugin tag, at a5f70d5, where the plugin manifest first appears. Why not v0.1.1? That newest version tag comes before the manifest, so it can't install as a plugin. Pin a version tag here once a release contains .claude-plugin/plugin.json.",
+      "$comment": "The ref pins the tag of your-attention's latest release, which contains .claude-plugin/plugin.json. Each release moves the ref to that release's tag, so an install takes the released commit, and the version in its plugin.json matches the tag.",
       "source": {
         "source": "url",
         "url": "https://github.com/elecnix/your-attention.git",
-        "ref": "claude-plugin"
+        "ref": "v0.2.1"
       },
       "description": "One inbox where every coding agent asks you questions as cards, and your answers reach them at once."
     },
