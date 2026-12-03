@@ -8,11 +8,11 @@
   "plugins": [
     {
       "name": "gh-monitor",
-      "$comment": "The ref is the claude-plugin tag, at d466ae2, because the repository has no version tag. That tag marks release 0.1.1, the version its plugin.json declares. Pin a version tag here once the repository has one.",
+      "$comment": "Pinned to the v0.1.2 tag of elecnix/claude-gh-monitor. That release makes the gh_monitor tool accept a unix: backend endpoint only.",
       "source": {
         "source": "url",
         "url": "https://github.com/elecnix/claude-gh-monitor.git",
-        "ref": "claude-plugin"
+        "ref": "v0.1.2"
       },
       "description": "Monitor GitHub pull requests in Claude Code by wrapping the gh monitor CLI."
     },
