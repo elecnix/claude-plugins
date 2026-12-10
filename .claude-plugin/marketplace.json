@@ -21,7 +21,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/elecnix/claude-agent-identity.git",
-        "ref": "v0.1.0"
+        "ref": "v0.1.1"
       },
       "description": "Gives every Claude Code session a minted agent handle such as cc-swift-koala-42."
     },
