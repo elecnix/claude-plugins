@@ -50,8 +50,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/elecnix/bellwether.git",
-        "ref": "plugin-v0.1.43",
-        "sha": "ace8652eb22fee787f51df848fd23ce72f7f34a9"
+        "ref": "plugin-v0.1.44",
+        "sha": "f42db6a0a8e260ac226c018beff62fc61d836f8d"
       },
       "description": "Start a child coding agent in a new herdr tab and get a new turn in the parent when it reports, goes idle, blocks, stalls or exits."
     },
